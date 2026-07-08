@@ -1,2 +1,2 @@
 # PHP
-Exemplos de projetos em php
+Exemplos de loja virutal em php e MySQL
